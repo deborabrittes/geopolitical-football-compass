@@ -250,8 +250,7 @@ function flagToCode(f){
 function esc(s){return s.replace(/'/g,"\\'")}
 function rf(flag){
   if(!flag) return '';
-  var code=flagToCode(flag);
-  return '<em class="fc">'+(code||'?')+'</em>';
+  return '<span style="font-size:1.1em;margin-right:2px;vertical-align:middle">'+flag+'</span>';
 }
 // Process a string that may contain flag emoji, replacing each with rf()
 function rfStr(s){
